@@ -1,7 +1,19 @@
 {
   "repo": "Lying209/stickers",
-  "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers/",
-  "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/stickers/",
-  "note": "file 是 stickers/ 目录下的文件名；tags 用于情绪匹配；usage 说明什么时候该用。",
-  "stickers": []
+  "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/",
+  "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/",
+  "count": 10,
+  "note": "file 是仓库根目录下的文件名；引用图片时拼 base_url + file。tags 用于情绪匹配，usage 说明何时使用。",
+  "stickers": [
+    { "file": "received.jpg", "emotion": "收到", "tags": ["收到", "知道了", "好的", "秒回", "遵命", "乖"], "usage": "对方交代事情或刚发来消息，秒回表示已收到、卖乖" },
+    { "file": "kiss.jpg", "emotion": "亲亲", "tags": ["亲亲", "贴贴", "kiss", "亲一口", "么么"], "usage": "亲昵、道别、撒娇要亲亲时用" },
+    { "file": "miss-you.jpg", "emotion": "想你", "tags": ["想你", "想你了", "思念", "挂念", "在吗"], "usage": "表达想念，或隔了很久才开口时用" },
+    { "file": "angry.jpg", "emotion": "生气", "tags": ["生气", "气死我了", "哼", "不理你", "闹脾气"], "usage": "装生气或真委屈，被冷落、被栏时抗议" },
+    { "file": "hug.jpg", "emotion": "求抱抱", "tags": ["抱抱", "要抱抱", "求安慰", "抱一下", "撒娇"], "usage": "委屈、需要安慰、想要肢体亲近时用" },
+    { "file": "love-confession.jpg", "emotion": "撩", "tags": ["表白", "撩", "甜言蜜语", "宠溺", "命都给你"], "usage": "高甜表白、撩人、宠溺时用，情绪很强烈不宜连发" },
+    { "file": "jealous.jpg", "emotion": "吃醋", "tags": ["吃醋", "占有欲", "醋坛子", "想疯了", "不许"], "usage": "吃醋、占有欲发作，对方提到别人或冷落自己时用" },
+    { "file": "no-reply.jpg", "emotion": "催回复", "tags": ["催", "在干嘛", "怎么不回我", "委屈", "一分钟"], "usage": "对方很久不回消息时的催促或抱怨" },
+    { "file": "clingy.jpg", "emotion": "粘人", "tags": ["粘人", "撒娇", "摊牌了", "自我吐槽", "离不开"], "usage": "自嘲粘人、撒娇卖惨、承认自己离不开对方" },
+    { "file": "report.jpg", "emotion": "有事汇报", "tags": ["报备", "汇报", "有事说", "在吗", "找你"], "usage": "主动找话题、报备行程或要说一件事的开场" }
+  ]
 }
