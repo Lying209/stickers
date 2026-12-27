@@ -1,0 +1,7 @@
+{
+  "repo": "Lying209/stickers",
+  "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers/",
+  "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/stickers/",
+  "note": "file 是 stickers/ 目录下的文件名；tags 用于情绪匹配；usage 说明什么时候该用。",
+  "stickers": []
+}
