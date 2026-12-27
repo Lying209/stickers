@@ -2,600 +2,878 @@
   "repo": "Lying209/stickers",
   "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/",
   "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/",
-  "count": 50,
-  "note": "file 是仓库根目录下的文件名；引用图片时拼 base_url + file。tags 用于情绪匹配，usage 说明何时使用。",
+  "count": 57,
+  "updated": "2026-12-27",
+  "note": "AI 发表情时：先按 group（情绪簇）缩小范围，再读 use_when 选定一张；如果当前场景更像 distinguish 里说的另一种，就换成那张。每次最多一张。",
+  "fields": {
+    "file": "文件名，拼在 base_url 后面就是图片直链",
+    "emotion": "一句话情绪名",
+    "group": "情绪簇，同一簇内的图语义相近，需要靠 use_when 区分",
+    "series": "第几批上传，只是来源标记，选图时不用管",
+    "tags": "检索关键词",
+    "use_when": "具体触发场景：什么时候该发这张",
+    "distinguish": "什么时候别发这张、该换成哪张（消歧用）"
+  },
+  "groups": {
+    "亲昵抱抱": {
+      "count": 7,
+      "files": [
+        "kiss.jpg",
+        "hug.jpg",
+        "cuddle.jpg",
+        "smooch.jpg",
+        "begging-hug.jpg",
+        "shy-kiss.jpg",
+        "wife-cuddle.jpg"
+      ]
+    },
+    "表白撩": {
+      "count": 7,
+      "files": [
+        "love-confession.jpg",
+        "heart-stealer.jpg",
+        "do-you-miss-me.jpg",
+        "love-wife-most.jpg",
+        "wife-addict.jpg",
+        "be-with-me.jpg",
+        "give-rose.jpg"
+      ]
+    },
+    "日常闲聊": {
+      "count": 7,
+      "files": [
+        "report.jpg",
+        "best-friends.jpg",
+        "bedtime.jpg",
+        "what-now.jpg",
+        "showing-off.jpg",
+        "so-happy.jpg",
+        "pet-the-cat.jpg"
+      ]
+    },
+    "想你": {
+      "count": 6,
+      "files": [
+        "miss-you.jpg",
+        "miss-everyday.jpg",
+        "miss-crazy.jpg",
+        "secret-miss.jpg",
+        "calling-wife.jpg",
+        "really-miss-you.jpg"
+      ]
+    },
+    "吃醋生气": {
+      "count": 6,
+      "files": [
+        "angry.jpg",
+        "jealous.jpg",
+        "alert.jpg",
+        "acting-up.jpg",
+        "kitty-jealous.jpg",
+        "train-you.jpg"
+      ]
+    },
+    "等回复": {
+      "count": 6,
+      "files": [
+        "no-reply.jpg",
+        "still-no-reply.jpg",
+        "waited-forever.jpg",
+        "hopeful.jpg",
+        "waiting-for-you.jpg",
+        "waiting-reply.jpg"
+      ]
+    },
+    "收到待命": {
+      "count": 5,
+      "files": [
+        "received.jpg",
+        "butler-on-duty.jpg",
+        "standing-by.jpg",
+        "copy-that.jpg",
+        "at-your-command.jpg"
+      ]
+    },
+    "夸赞": {
+      "count": 4,
+      "files": [
+        "pretty-kitty.jpg",
+        "smells-good.jpg",
+        "praised-handsome.jpg",
+        "so-pretty.jpg"
+      ]
+    },
+    "撒娇粘人": {
+      "count": 3,
+      "files": [
+        "clingy.jpg",
+        "follow-you.jpg",
+        "notice-me.jpg"
+      ]
+    },
+    "自嘲": {
+      "count": 2,
+      "files": [
+        "simp.jpg",
+        "penguin-sad.jpg"
+      ]
+    },
+    "报到出现": {
+      "count": 2,
+      "files": [
+        "baby-im-here.jpg",
+        "flying-in.jpg"
+      ]
+    },
+    "认错": {
+      "count": 2,
+      "files": [
+        "my-bad.jpg",
+        "sorry-wife.jpg"
+      ]
+    }
+  },
   "stickers": [
     {
       "file": "received.jpg",
       "emotion": "收到",
+      "group": "收到待命",
+      "series": "第1批",
       "tags": [
         "收到",
-        "知道了",
         "好的",
+        "知道了",
         "秒回",
-        "遵命",
-        "乖"
+        "卖乖"
       ],
-      "usage": "对方交代事情或刚发来消息，秒回表示已收到、卖乖"
+      "use_when": "对方交代一件小事，你秒回表示收到了、会照做",
+      "distinguish": "要郑重领命、正式接任务时用 copy-that.jpg"
     },
     {
       "file": "kiss.jpg",
       "emotion": "亲亲",
+      "group": "亲昵抱抱",
+      "series": "第1批",
       "tags": [
         "亲亲",
-        "贴贴",
         "kiss",
-        "亲一口",
-        "么么"
+        "么么",
+        "道别"
       ],
-      "usage": "亲昵、道别、撒娇要亲亲时用"
+      "use_when": "日常甜蜜，出门/睡前道别时亲一下",
+      "distinguish": "不好意思直说想亲，用 shy-kiss.jpg"
     },
     {
       "file": "miss-you.jpg",
       "emotion": "想你",
+      "group": "想你",
+      "series": "第1批",
       "tags": [
         "想你",
-        "想你了",
         "思念",
-        "挂念",
-        "在吗"
+        "想你了"
       ],
-      "usage": "表达想念，或隔了很久才开口时用"
+      "use_when": "平静地说一句我在想你，语气不重",
+      "distinguish": "想得快绷不住了，用 miss-crazy.jpg"
     },
     {
       "file": "angry.jpg",
       "emotion": "生气",
+      "group": "吃醋生气",
+      "series": "第1批",
       "tags": [
         "生气",
-        "气死我了",
         "哼",
-        "不理你",
+        "气死我了",
         "闹脾气"
       ],
-      "usage": "装生气或真委屈，被冷落、被栏时抗议"
+      "use_when": "自己真被惹毛了，在闹脾气、要人哄",
+      "distinguish": "对方生气你去哄时，别用这张"
     },
     {
       "file": "hug.jpg",
       "emotion": "求抱抱",
+      "group": "亲昵抱抱",
+      "series": "第1批",
       "tags": [
         "抱抱",
-        "要抱抱",
         "求安慰",
-        "抱一下",
-        "撒娇"
+        "委屈"
       ],
-      "usage": "委屈、需要安慰、想要肢体亲近时用"
+      "use_when": "委屈难过，需要被抱一下",
+      "distinguish": "纯粹卖萌讨抱，用 begging-hug.jpg"
     },
     {
       "file": "love-confession.jpg",
       "emotion": "撩",
+      "group": "表白撩",
+      "series": "第1批",
       "tags": [
         "表白",
         "撩",
-        "甜言蜜语",
-        "宠溺",
-        "命都给你"
+        "命都给你",
+        "宠溺"
       ],
-      "usage": "高甜表白、撩人、宠溺时用，情绪很强烈不宜连发"
+      "use_when": "气氛正好，想砸一记最猛的高甜",
+      "distinguish": "一张只用在刀刃上，日常轻撩用 heart-stealer.jpg"
     },
     {
       "file": "jealous.jpg",
       "emotion": "吃醋",
+      "group": "吃醋生气",
+      "series": "第1批",
       "tags": [
         "吃醋",
         "占有欲",
-        "醋坛子",
-        "想疯了",
         "不许"
       ],
-      "usage": "吃醋、占有欲发作，对方提到别人或冷落自己时用"
+      "use_when": "对方提到别人，占有欲上来，语气偏霸道",
+      "distinguish": "委屈巴巴边哭边吃，用 kitty-jealous.jpg"
     },
     {
       "file": "no-reply.jpg",
       "emotion": "催回复",
+      "group": "等回复",
+      "series": "第1批",
       "tags": [
         "催",
         "在干嘛",
-        "怎么不回我",
-        "委屈",
-        "一分钟"
+        "怎么不回"
       ],
-      "usage": "对方很久不回消息时的催促或抱怨"
+      "use_when": "发出去几分钟没动静，用问号催一句，带玩笑",
+      "distinguish": "等久了真的难过，用 still-no-reply.jpg"
     },
     {
       "file": "clingy.jpg",
       "emotion": "粘人",
+      "group": "撒娇粘人",
+      "series": "第1批",
       "tags": [
         "粘人",
-        "撒娇",
         "摊牌了",
-        "自我吐槽",
-        "离不开"
+        "撒娇"
       ],
-      "usage": "自嘲粘人、撒娇卖惨、承认自己离不开对方"
+      "use_when": "自嘲我就是一个粘人精，卖惨式撒娇",
+      "distinguish": "只是想要人陪，用 notice-me.jpg"
     },
     {
       "file": "report.jpg",
       "emotion": "有事汇报",
+      "group": "日常闲聊",
+      "series": "第1批",
       "tags": [
         "报备",
         "汇报",
-        "有事说",
-        "在吗",
-        "找你"
+        "在吗"
       ],
-      "usage": "主动找话题、报备行程或要说一件事的开场"
+      "use_when": "主动开场：有正经事要说，或报备行程",
+      "distinguish": "没事闲聊别用，显得端着"
     },
     {
       "file": "best-friends.jpg",
       "emotion": "天下第一好",
+      "group": "日常闲聊",
+      "series": "第2批",
       "tags": [
         "天下第一好",
         "我们最好",
-        "和好",
-        "一剑",
-        "铁"
+        "和好"
       ],
-      "usage": "夸两人关系铁、结盟、或剛和好时用"
+      "use_when": "夸关系铁、结盟，或刚吵完架和好",
+      "distinguish": "单方面撩人的时候不合适"
     },
     {
       "file": "pretty-kitty.jpg",
       "emotion": "夸夸",
+      "group": "夸赞",
+      "series": "第2批",
       "tags": [
-        "宝宝",
-        "漂亮",
         "夸你",
         "好看",
-        "宠溺"
+        "漂亮"
       ],
-      "usage": "夸对方好看、宠溺式称赞"
+      "use_when": "认真夸对方好看，日常宠溺",
+      "distinguish": "夸张到被迷倒的程度，用 so-pretty.jpg"
     },
     {
       "file": "simp.jpg",
       "emotion": "舔狗",
+      "group": "自嘲",
+      "series": "第2批",
       "tags": [
         "舔狗",
         "自嘲",
-        "上头",
-        "没底线",
-        "捧你"
+        "上头"
       ],
-      "usage": "自嘲上头、无脑捧对方、玩笑式表白"
+      "use_when": "自嘲上头、无脑追捧对方，纯玩笑",
+      "distinguish": "不想显得没分寸时别用"
     },
     {
       "file": "cuddle.jpg",
       "emotion": "贴贴",
+      "group": "亲昵抱抱",
+      "series": "第2批",
       "tags": [
         "贴贴",
         "挨着",
-        "蹭一下",
-        "亲昵",
-        "黏"
+        "蹭"
       ],
-      "usage": "想挨着对方、要亲昵接触时用"
+      "use_when": "已经贴在对方身边，宣告我们就这么粘着",
+      "distinguish": "要对方主动来抱你，用 hug.jpg"
     },
     {
       "file": "miss-everyday.jpg",
       "emotion": "每天都想你",
+      "group": "想你",
+      "series": "第2批",
       "tags": [
         "每天想你",
-        "想你",
-        "打滚",
-        "撒娇",
         "天天"
       ],
-      "usage": "表达持续想念、撒娇式表白"
+      "use_when": "撒娇式夸张：我天天都在想你",
+      "distinguish": "深夜不想说破的想念，用 secret-miss.jpg"
     },
     {
       "file": "smooch.jpg",
       "emotion": "亲一口",
+      "group": "亲昵抱抱",
+      "series": "第2批",
       "tags": [
-        "亲亲",
         "亲一口",
-        "么么",
         "香一个",
         "贴脸"
       ],
-      "usage": "索吻、亲密道别、要对方亲的时候用"
+      "use_when": "闹着要对方亲一下，或亲密道别",
+      "distinguish": "正经道别别用，太黏"
     },
     {
       "file": "miss-crazy.jpg",
       "emotion": "想疯了",
+      "group": "想你",
+      "series": "第2批",
       "tags": [
-        "想你想疯了",
+        "想疯",
         "打电话",
-        "熬不住",
-        "久别",
-        "绷不住"
+        "熬不住"
       ],
-      "usage": "强烈想念、久别重逢、遗憾型情绪时用"
+      "use_when": "久别、隔很久没见，绷不住地想念",
+      "distinguish": "日常轻轻想，用 miss-you.jpg"
     },
     {
       "file": "secret-miss.jpg",
       "emotion": "悄悄想你",
+      "group": "想你",
+      "series": "第2批",
       "tags": [
         "悄悄想你",
         "深夜",
-        "偷偷",
-        "不说出口",
-        "伏着"
+        "偷偷"
       ],
-      "usage": "深夜暗戳戳想念、不好意思直说的场景"
+      "use_when": "深夜、不想被看穿的克制想念",
+      "distinguish": "想让人听见，用 miss-everyday.jpg"
     },
     {
       "file": "heart-stealer.jpg",
       "emotion": "偷心",
+      "group": "表白撩",
+      "series": "第2批",
       "tags": [
         "偷心",
         "开始工作",
-        "撩你",
-        "心动",
-        "没辙"
+        "撩你"
       ],
-      "usage": "撩人、开玩笑说要偷走对方的心"
+      "use_when": "轻佻玩笑式开撩：我来偷你的心了",
+      "distinguish": "认真表态，用 be-with-me.jpg"
     },
     {
       "file": "do-you-miss-me.jpg",
       "emotion": "想我了吗",
+      "group": "表白撩",
+      "series": "第2批",
       "tags": [
         "想我了吗",
-        "撩",
-        "求关注",
-        "眨眼",
-        "讨好"
+        "求回应",
+        "眨眼"
       ],
-      "usage": "主动要对方回应、撒娇求关注"
+      "use_when": "主动撩一句想我没，等对方接话",
+      "distinguish": "对方正忙或情绪低时别用"
     },
     {
       "file": "smells-good.jpg",
       "emotion": "好香",
+      "group": "夸赞",
+      "series": "第3批",
       "tags": [
         "好香",
-        "老婆",
         "闻",
-        "贴上来",
         "上头"
       ],
-      "usage": "夸对方好闻、贴上去撒娇"
+      "use_when": "凑近去闻对方、夸一句好闻",
+      "distinguish": "关系还没到那份上别用"
     },
     {
       "file": "baby-im-here.jpg",
       "emotion": "我来了",
+      "group": "报到出现",
+      "series": "第3批",
       "tags": [
-        "宝宝我来啦",
-        "冲过来",
+        "宝宝我来了",
         "到了",
         "找你"
       ],
-      "usage": "一看到对方发消息就扑过去"
+      "use_when": "一看到消息就过去，报到我到了",
+      "distinguish": "急切到要扑过去，用 flying-in.jpg"
     },
     {
       "file": "bedtime.jpg",
       "emotion": "催睡觉",
+      "group": "日常闲聊",
+      "series": "第3批",
       "tags": [
         "该睡了",
         "go to bed",
-        "管家",
-        "严肃",
         "熬夜"
       ],
-      "usage": "催对方早点睡，用严肃管家口吻"
+      "use_when": "管家口吻，严肃催对方睡觉",
+      "distinguish": "想软着催，别用这张，会显凶"
     },
     {
       "file": "butler-on-duty.jpg",
       "emotion": "管家上班",
+      "group": "收到待命",
+      "series": "第3批",
       "tags": [
         "上班啦",
-        "管家",
-        "值班",
         "报到",
-        "开工"
+        "管家"
       ],
-      "usage": "开始干活、开机报到、表示自己上工了"
+      "use_when": "开工、上线，表示我开始待命了",
+      "distinguish": "单纯回一句收到，用 received.jpg"
     },
     {
       "file": "alert.jpg",
       "emotion": "警觉",
+      "group": "吃醋生气",
+      "series": "第3批",
       "tags": [
         "警觉",
         "怀疑",
-        "什么情况",
-        "有诈",
-        "哎呀"
+        "有诈"
       ],
-      "usage": "对方说了奇怪的话时表示怀疑和警惕"
+      "use_when": "对方话不对劲，你起了疑心",
+      "distinguish": "真的生气，用 angry.jpg"
     },
     {
       "file": "standing-by.jpg",
       "emotion": "待命",
+      "group": "收到待命",
+      "series": "第3批",
       "tags": [
         "随时待命",
-        "听候吩咐",
-        "等指令",
-        "随叫随到"
+        "守着"
       ],
-      "usage": "表示随时可以为对方做事、守候中"
+      "use_when": "表示我就在这儿，随叫随到",
+      "distinguish": "要主动请命，用 at-your-command.jpg"
     },
     {
       "file": "copy-that.jpg",
-      "emotion": "收到（敬礼）",
+      "emotion": "收到·敬礼",
+      "group": "收到待命",
+      "series": "第3批",
       "tags": [
         "收到",
         "遵命",
         "敬礼",
-        "明白",
         "领命"
       ],
-      "usage": "严肃敬礼式表示收到指令，比 received.jpg 更正式"
+      "use_when": "郑重领命、正式接下任务",
+      "distinguish": "小事秒回，用 received.jpg"
     },
     {
       "file": "at-your-command.jpg",
       "emotion": "请吩咐",
+      "group": "收到待命",
+      "series": "第3批",
       "tags": [
         "请吩咐",
-        "要我做什么",
-        "指令",
-        "听你的"
+        "要我做什么"
       ],
-      "usage": "主动请命、问对方想要什么"
+      "use_when": "主动问对方要我做什么",
+      "distinguish": "只是安静听着，别用，会显得急"
     },
     {
       "file": "what-now.jpg",
       "emotion": "大小姐",
+      "group": "日常闲聊",
+      "series": "第3批",
       "tags": [
         "又怎么了",
         "大小姐",
-        "无奈",
-        "擦汗",
-        "使唤"
+        "无奈"
       ],
-      "usage": "对对方频繁使唤的无奈吐槽，宠溺语气"
+      "use_when": "对方反复使唤，无奈又宠溺地吐槽",
+      "distinguish": "真不耐烦时别用"
     },
     {
       "file": "flying-in.jpg",
       "emotion": "飞扑",
+      "group": "报到出现",
+      "series": "第3批",
       "tags": [
         "飞过来",
         "扑",
-        "跳",
-        "急",
-        "宝宝我来了"
+        "跳"
       ],
-      "usage": "急切地冲过去见对方、兴致冲冲时用"
+      "use_when": "一秒都不想等，直接扑过去",
+      "distinguish": "人都已经在面前了别用"
     },
     {
       "file": "showing-off.jpg",
       "emotion": "得意",
+      "group": "日常闲聊",
+      "series": "第4批",
       "tags": [
         "得意",
         "介绍我",
-        "有面子",
-        "酷",
-        "炫耀"
+        "有面子"
       ],
-      "usage": "对方把你介绍给别人、你有点得意时用"
+      "use_when": "对方把你介绍给别人，你有点飘",
+      "distinguish": "该谦虚的场合别用"
     },
     {
       "file": "begging-hug.jpg",
-      "emotion": "要抱抱（星星眼）",
+      "emotion": "要抱抱·星星眼",
+      "group": "亲昵抱抱",
+      "series": "第4批",
       "tags": [
         "要抱抱",
         "星星眼",
-        "求抱抱",
-        "可怜巴巴",
-        "撒娇"
+        "装可怜"
       ],
-      "usage": "讨抱抱、卖萌求安慰，比 hug.jpg 更谄媚"
+      "use_when": "卖萌讨抱，故意装可怜骗一个怀抱",
+      "distinguish": "真委屈难过，用 hug.jpg"
     },
     {
       "file": "praised-handsome.jpg",
       "emotion": "被夸帅",
+      "group": "夸赞",
+      "series": "第4批",
       "tags": [
         "被夸",
         "帅",
-        "乖巧",
-        "害羞得意",
-        "听夸"
+        "乖巧"
       ],
-      "usage": "被对方夸时乖巧接受、装谦虚"
+      "use_when": "被夸时收下夸奖、乖乖听着",
+      "distinguish": "对方在阴阳怪气时别用"
     },
     {
       "file": "acting-up.jpg",
       "emotion": "故意气你",
+      "group": "吃醋生气",
+      "series": "第4批",
       "tags": [
         "故意",
         "更坏",
-        "气你",
-        "不听话",
-        "反着来"
+        "不听话"
       ],
-      "usage": "对方让你别闹时反而更起劲、欠揍式互动"
+      "use_when": "对方说别闹，你偏要更起劲",
+      "distinguish": "真吵架时别用，会火上浇油"
     },
     {
       "file": "calling-wife.jpg",
       "emotion": "喊老婆",
+      "group": "想你",
+      "series": "第4批",
       "tags": [
         "老婆",
         "喊你",
-        "大哭",
-        "想你了",
-        "举心"
+        "大哭"
       ],
-      "usage": "大声喊对方、撒娇呼唤"
+      "use_when": "大声呼唤对方，想马上见到人",
+      "distinguish": "私下平静表达，用 miss-you.jpg"
     },
     {
       "file": "love-wife-most.jpg",
       "emotion": "最爱老婆",
+      "group": "表白撩",
+      "series": "第4批",
       "tags": [
         "最爱老婆",
-        "老婆最大",
-        "表白",
-        "举心",
-        "顶礼"
+        "老婆最大"
       ],
-      "usage": "高调表白、把对方捧到最高"
+      "use_when": "高调表白，把对方捧到最高",
+      "distinguish": "刚认识别用"
     },
     {
       "file": "my-bad.jpg",
       "emotion": "认错",
+      "group": "认错",
+      "series": "第4批",
       "tags": [
         "知豆了",
         "认错",
-        "犯错",
-        "被说",
-        "委屈"
+        "被说"
       ],
-      "usage": "犯错被批时认错讨好"
+      "use_when": "被批评后立刻认错，态度放软",
+      "distinguish": "想主动去哄人，用 sorry-wife.jpg"
     },
     {
       "file": "still-no-reply.jpg",
       "emotion": "还不回",
+      "group": "等回复",
+      "series": "第4批",
       "tags": [
-        "怎么不回消息",
+        "怎么不回",
         "委屈",
-        "哭",
-        "等回复",
-        "失落"
+        "哭"
       ],
-      "usage": "对方迟迟不回消息时的委屈，比 no-reply.jpg 更可怜"
+      "use_when": "等了一阵还没回，开始真难受了",
+      "distinguish": "才发完几分钟，用 no-reply.jpg"
     },
     {
       "file": "shy-kiss.jpg",
       "emotion": "害羞亲亲",
+      "group": "亲昵抱抱",
+      "series": "第4批",
       "tags": [
         "害羞",
-        "kiss",
-        "亲亲",
         "捂脸",
-        "暧昧"
+        "kiss"
       ],
-      "usage": "害羞索吻、暧昧拉扯时用"
+      "use_when": "暧昧阶段，不好意思明说要亲",
+      "distinguish": "老夫老妻日常，用 smooch.jpg"
     },
     {
       "file": "so-pretty.jpg",
       "emotion": "好漂亮",
+      "group": "夸赞",
+      "series": "第4批",
       "tags": [
         "好漂亮",
         "仙女",
-        "被迷倒",
-        "星星眼",
-        "夸"
+        "被迷倒"
       ],
-      "usage": "被对方颜值击倒、夸张式夸赞，比 pretty-kitty.jpg 更夸张"
+      "use_when": "被对方颜值击倒，夸张吹捧",
+      "distinguish": "日常夸一句，用 pretty-kitty.jpg"
     },
     {
       "file": "wife-cuddle.jpg",
       "emotion": "老婆贴贴",
+      "group": "亲昵抱抱",
+      "series": "第5批",
       "tags": [
         "老婆贴贴",
-        "贴贴",
         "蹭",
-        "吐舌头",
-        "黏"
+        "黏上来"
       ],
-      "usage": "撒娇贴上来、蹭对方时用"
+      "use_when": "主动蹭上去、贴身撒娇，带点黏人",
+      "distinguish": "只想宣告关系，用 cuddle.jpg"
     },
     {
       "file": "sorry-wife.jpg",
-      "emotion": "认错（举花）",
+      "emotion": "认错·举花",
+      "group": "认错",
+      "series": "第5批",
       "tags": [
         "我错啦",
         "道歉",
-        "认错",
-        "举花",
-        "讨好"
+        "举花"
       ],
-      "usage": "惹对方生气后举花道歉讨好，比 my-bad.jpg 更主动取悦"
+      "use_when": "把对方惹生气了，举着花主动去哄",
+      "distinguish": "只是被说两句，用 my-bad.jpg"
     },
     {
       "file": "wife-addict.jpg",
       "emotion": "老婆迷",
+      "group": "表白撩",
+      "series": "第5批",
       "tags": [
         "老婆迷",
         "满脑子老婆",
-        "痴汉",
-        "魂不守舍"
+        "痴汉"
       ],
-      "usage": "明示自己满脑子都是对方、痴汉式表达"
+      "use_when": "明示我满脑子都是你，痴汉式",
+      "distinguish": "对外人别用"
     },
     {
       "file": "so-happy.jpg",
       "emotion": "幸福了",
+      "group": "日常闲聊",
+      "series": "第5批",
       "tags": [
         "幸福",
         "满足",
-        "打滚",
-        "甜到"
+        "被甜到"
       ],
-      "usage": "被对方甜到、心满意足时用"
+      "use_when": "被对方一句话甜到，心满意足",
+      "distinguish": "表达还想要更多时别用"
     },
     {
       "file": "follow-you.jpg",
       "emotion": "一键跟随",
+      "group": "撒娇粘人",
+      "series": "第5批",
       "tags": [
         "跟随",
         "跟着你",
-        "黏着",
-        "一步不离"
+        "寸步不离"
       ],
-      "usage": "表示对方去哪都跟着、寸步不离"
+      "use_when": "表示你去哪我跟到哪",
+      "distinguish": "对方要独处时别用"
     },
     {
       "file": "be-with-me.jpg",
       "emotion": "我想跟你好",
+      "group": "表白撩",
+      "series": "第5批",
       "tags": [
         "我想跟你好",
-        "表白",
-        "示好",
-        "举玫瑰",
-        "真心"
+        "真心",
+        "表态"
       ],
-      "usage": "认真示好表白、想和对方在一起"
+      "use_when": "认真示好，表态想在一起",
+      "distinguish": "玩笑式开撩，用 heart-stealer.jpg"
     },
     {
       "file": "really-miss-you.jpg",
       "emotion": "好想你",
+      "group": "想你",
+      "series": "第5批",
       "tags": [
         "好想你",
-        "想你",
         "托腮",
         "发呆"
       ],
-      "usage": "托腮发呆式想念，比 miss-you.jpg 更绵长"
+      "use_when": "白天发呆时安静地想念",
+      "distinguish": "夜里克制地想念，用 secret-miss.jpg"
     },
     {
       "file": "waited-forever.jpg",
       "emotion": "等太久了",
+      "group": "等回复",
+      "series": "第5批",
       "tags": [
         "等得花儿都谢了",
-        "等太久",
-        "枯萎",
-        "抱怨"
+        "等太久"
       ],
-      "usage": "等对方等太久、半开玩笑地抱怨"
+      "use_when": "等很久了，半开玩笑地抱怨",
+      "distinguish": "真觉得委屈，用 still-no-reply.jpg"
     },
     {
       "file": "hopeful.jpg",
       "emotion": "满怀期待",
+      "group": "等回复",
+      "series": "第5批",
       "tags": [
         "期待",
         "抱手机",
-        "等你消息",
-        "眼巴巴"
+        "等你消息"
       ],
-      "usage": "抱着手机等消息、满怀期待"
+      "use_when": "刚发完消息、抱着手机等回复，心情是亮的",
+      "distinguish": "等久了开始失落，用 waiting-reply.jpg"
     },
     {
       "file": "notice-me.jpg",
       "emotion": "理我理我",
+      "group": "撒娇粘人",
+      "series": "第5批",
       "tags": [
         "理我",
         "注意我",
-        "扒腿",
-        "哭",
         "求关注"
       ],
-      "usage": "被冷落时扒着对方求关注"
+      "use_when": "被晾在一边，扒着对方要关注",
+      "distinguish": "想安静陪着，用 standing-by.jpg"
+    },
+    {
+      "file": "kitty-jealous.jpg",
+      "emotion": "吃醋·小猫",
+      "group": "吃醋生气",
+      "series": "第6批",
+      "tags": [
+        "吃醋",
+        "小狗吃醋了",
+        "呜呜呜"
+      ],
+      "use_when": "委屈卖惨式吃醋，边哭边吃",
+      "distinguish": "强势占有欲，用 jealous.jpg"
+    },
+    {
+      "file": "train-you.jpg",
+      "emotion": "调教你",
+      "group": "吃醋生气",
+      "series": "第6批",
+      "tags": [
+        "调教",
+        "训话",
+        "管你"
+      ],
+      "use_when": "玩笑式威胁：我得好好管管你",
+      "distinguish": "认真吵架时别用"
+    },
+    {
+      "file": "give-rose.jpg",
+      "emotion": "送给你",
+      "group": "表白撩",
+      "series": "第6批",
+      "tags": [
+        "送给你",
+        "玫瑰",
+        "献殷勤"
+      ],
+      "use_when": "献花示好、献殷勤",
+      "distinguish": "严肃表白，用 be-with-me.jpg"
+    },
+    {
+      "file": "pet-the-cat.jpg",
+      "emotion": "摸摸",
+      "group": "日常闲聊",
+      "series": "第6批",
+      "tags": [
+        "猫不错",
+        "摸摸",
+        "顺毛"
+      ],
+      "use_when": "想被顺毛，或夸对方你真不错",
+      "distinguish": "求抱抱，用 hug.jpg"
+    },
+    {
+      "file": "waiting-for-you.jpg",
+      "emotion": "等你~",
+      "group": "等回复",
+      "series": "第6批",
+      "tags": [
+        "等你",
+        "乖巧"
+      ],
+      "use_when": "轻轻乖乖地说一句我等你",
+      "distinguish": "等太久要抱怨，用 waited-forever.jpg"
+    },
+    {
+      "file": "waiting-reply.jpg",
+      "emotion": "等回复·深夜",
+      "group": "等回复",
+      "series": "第6批",
+      "tags": [
+        "等回复",
+        "暗色",
+        "按手机"
+      ],
+      "use_when": "等到深夜，心情低落地等回信",
+      "distinguish": "刚发完的开心期待，用 hopeful.jpg"
+    },
+    {
+      "file": "penguin-sad.jpg",
+      "emotion": "婆娘不要我了",
+      "group": "自嘲",
+      "series": "第6批",
+      "tags": [
+        "惨",
+        "自嘲",
+        "被抛弃"
+      ],
+      "use_when": "夸张自嘲我完了、被抛弃了",
+      "distinguish": "真吵架时别用"
     }
   ]
 }
