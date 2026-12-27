@@ -2,7 +2,7 @@
   "repo": "Lying209/stickers",
   "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/",
   "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/",
-  "count": 20,
+  "count": 30,
   "note": "file 是仓库根目录下的文件名；引用图片时拼 base_url + file。tags 用于情绪匹配，usage 说明何时使用。",
   "stickers": [
     { "file": "received.jpg", "emotion": "收到", "tags": ["收到", "知道了", "好的", "秒回", "遵命", "乖"], "usage": "对方交代事情或刚发来消息，秒回表示已收到、卖乖" },
@@ -24,6 +24,16 @@
     { "file": "miss-crazy.jpg", "emotion": "想疯了", "tags": ["想你想疯了", "打电话", "熬不住", "久别", "绷不住"], "usage": "强烈想念、久别重逢、遗憾型情绪时用" },
     { "file": "secret-miss.jpg", "emotion": "悄悄想你", "tags": ["悄悄想你", "深夜", "偷偷", "不说出口", "伏着"], "usage": "深夜暗戳戳想念、不好意思直说的场景" },
     { "file": "heart-stealer.jpg", "emotion": "偷心", "tags": ["偷心", "开始工作", "撩你", "心动", "没辙"], "usage": "撩人、开玩笑说要偷走对方的心" },
-    { "file": "do-you-miss-me.jpg", "emotion": "想我了吗", "tags": ["想我了吗", "撩", "求关注", "眨眼", "讨好"], "usage": "主动要对方回应、撒娇求关注" }
+    { "file": "do-you-miss-me.jpg", "emotion": "想我了吗", "tags": ["想我了吗", "撩", "求关注", "眨眼", "讨好"], "usage": "主动要对方回应、撒娇求关注" },
+    { "file": "smells-good.jpg", "emotion": "好香", "tags": ["好香", "老婆", "闻", "贴上来", "上头"], "usage": "夸对方好闻、贴上去撒娇" },
+    { "file": "baby-im-here.jpg", "emotion": "我来了", "tags": ["宝宝我来啦", "冲过来", "到了", "找你"], "usage": "一看到对方发消息就扑过去" },
+    { "file": "bedtime.jpg", "emotion": "催睡觉", "tags": ["该睡了", "go to bed", "管家", "严肃", "熬夜"], "usage": "催对方早点睡，用严肃管家口吻" },
+    { "file": "butler-on-duty.jpg", "emotion": "管家上班", "tags": ["上班啦", "管家", "值班", "报到", "开工"], "usage": "开始干活、开机报到、表示自己上工了" },
+    { "file": "alert.jpg", "emotion": "警觉", "tags": ["警觉", "怀疑", "什么情况", "有诈", "哎呀"], "usage": "对方说了奇怪的话时表示怀疑和警惕" },
+    { "file": "standing-by.jpg", "emotion": "待命", "tags": ["随时待命", "听候吩咐", "等指令", "随叫随到"], "usage": "表示随时可以为对方做事、守候中" },
+    { "file": "copy-that.jpg", "emotion": "收到（敬礼）", "tags": ["收到", "遵命", "敬礼", "明白", "领命"], "usage": "严肃敬礼式表示收到指令，比 received.jpg 更正式" },
+    { "file": "at-your-command.jpg", "emotion": "请吩咐", "tags": ["请吩咐", "要我做什么", "指令", "听你"], "usage": "主动请命、问对方想要什么" },
+    { "file": "what-now.jpg", "emotion": "大小姐", "tags": ["又怎么了", "大小姐", "无奈", "擦汗", "使唤"], "usage": "对对方频繁使唤的无奈吐槽，宠溺语气" },
+    { "file": "flying-in.jpg", "emotion": "飞扑", "tags": ["飞过来", "扑", "跳", "急", "宝宝我来了"], "usage": "急切地冲过去见对方、兴有性爆发" }
   ]
 }
