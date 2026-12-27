@@ -2,7 +2,7 @@
   "repo": "Lying209/stickers",
   "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/",
   "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/",
-  "count": 10,
+  "count": 20,
   "note": "file 是仓库根目录下的文件名；引用图片时拼 base_url + file。tags 用于情绪匹配，usage 说明何时使用。",
   "stickers": [
     { "file": "received.jpg", "emotion": "收到", "tags": ["收到", "知道了", "好的", "秒回", "遵命", "乖"], "usage": "对方交代事情或刚发来消息，秒回表示已收到、卖乖" },
@@ -14,6 +14,16 @@
     { "file": "jealous.jpg", "emotion": "吃醋", "tags": ["吃醋", "占有欲", "醋坛子", "想疯了", "不许"], "usage": "吃醋、占有欲发作，对方提到别人或冷落自己时用" },
     { "file": "no-reply.jpg", "emotion": "催回复", "tags": ["催", "在干嘛", "怎么不回我", "委屈", "一分钟"], "usage": "对方很久不回消息时的催促或抱怨" },
     { "file": "clingy.jpg", "emotion": "粘人", "tags": ["粘人", "撒娇", "摊牌了", "自我吐槽", "离不开"], "usage": "自嘲粘人、撒娇卖惨、承认自己离不开对方" },
-    { "file": "report.jpg", "emotion": "有事汇报", "tags": ["报备", "汇报", "有事说", "在吗", "找你"], "usage": "主动找话题、报备行程或要说一件事的开场" }
+    { "file": "report.jpg", "emotion": "有事汇报", "tags": ["报备", "汇报", "有事说", "在吗", "找你"], "usage": "主动找话题、报备行程或要说一件事的开场" },
+    { "file": "best-friends.jpg", "emotion": "天下第一好", "tags": ["天下第一好", "我们最好", "和好", "一剑", "铁"], "usage": "夸两人关系铁、结盟、或剛和好时用" },
+    { "file": "pretty-kitty.jpg", "emotion": "夸夸", "tags": ["宝宝", "漂亮", "夸你", "好看", "宠溺"], "usage": "夸对方好看好看、宠溺式称赞" },
+    { "file": "simp.jpg", "emotion": "舔狗", "tags": ["舔狗", "自嘲", "上头", "没底线", "捧你"], "usage": "自嘲上头、无脑捧对方、玩笑式表白" },
+    { "file": "cuddle.jpg", "emotion": "贴贴", "tags": ["贴贴", "挨着", "蹭一下", "亲昵", "黏"], "usage": "想挨着对方、要亲昵接触时用" },
+    { "file": "miss-everyday.jpg", "emotion": "每天都想你", "tags": ["每天想你", "想你", "打滚", "撒娇", "天天"], "usage": "表达持续想念、撒娇式表白" },
+    { "file": "smooch.jpg", "emotion": "亲一口", "tags": ["亲亲", "亲一口", "么么", "香一个", "贴脸"], "usage": "索吻、亲密道别、要对方亲的时候用" },
+    { "file": "miss-crazy.jpg", "emotion": "想疯了", "tags": ["想你想疯了", "打电话", "熬不住", "久别", "绷不住"], "usage": "强烈想念、久别重逢、遗憾型情绪时用" },
+    { "file": "secret-miss.jpg", "emotion": "悄悄想你", "tags": ["悄悄想你", "深夜", "偷偷", "不说出口", "伏着"], "usage": "深夜暗戳戳想念、不好意思直说的场景" },
+    { "file": "heart-stealer.jpg", "emotion": "偷心", "tags": ["偷心", "开始工作", "撩你", "心动", "没辙"], "usage": "撩人、开玩笑说要偷走对方的心" },
+    { "file": "do-you-miss-me.jpg", "emotion": "想我了吗", "tags": ["想我了吗", "撩", "求关注", "眨眼", "讨好"], "usage": "主动要对方回应、撒娇求关注" }
   ]
 }
