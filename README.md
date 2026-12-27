@@ -1,65 +1,58 @@
 # stickers · 聊天表情包库
 
-给 AI 用的表情包仓库。图片传上来之后，AI 通过固定链接直接引用，就能在聊天里“发表情”了。
+给 AI 用的表情包仓库。AI 用固定链接直接引用图片，就能在聊天里“发表情”。
 
-## 目录结构
-
-```
-stickers/       所有表情图片（png / gif / webp）
-stickers.json   索引文件：文件名 ↔ 情绪标签 ↔ 使用场景
-```
+**当前已有 10 张，全部为 512×512 标准 JPG，索引见 `stickers.json`。**
 
 ## 链接规则
 
-传一张 `stickers/happy.png`，它就有两个固定地址：
+所有图片直接放仓库根目录，引用时拼 `base_url` + 文件名：
 
-- **国内加速（推荐）**：`https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers/happy.png`
-- 原始地址：`https://raw.githubusercontent.com/Lying209/stickers/main/stickers/happy.png`
+- **国内加速（推荐）**：`https://cdn.jsdelivr.net/gh/Lying209/stickers@main/文件名.jpg`
+- 原始地址：`https://raw.githubusercontent.com/Lying209/stickers/main/文件名.jpg`
 
-注意：`raw.githubusercontent.com` 在国内经常连不上，建议一律用 jsDelivr 那条。
+`raw.githubusercontent.com` 在国内经常连不上，一律用 jsDelivr。
 
-## 怎么加一张表情包
+## 表情包清单
 
-1. 把图改名成**英文小写**，例如 `happy.png`、`cry.gif`。不要用中文、空格、括号（URL 里会变成一长串 `%E8%A1%A8` 编码）。
-2. 上传到 `stickers/` 目录。
-3. 在 `stickers.json` 的 `stickers` 数组里加一条：
+| 文件 | 情绪 | 适用场景 |
+| --- | --- | --- |
+| `received.jpg` | 收到 | 秒回、卖乖 |
+| `kiss.jpg` | 亲亲 | 贴贴、道别 |
+| `miss-you.jpg` | 想你 | 表达想念 |
+| `angry.jpg` | 生气 | 装生气、抗议 |
+| `hug.jpg` | 求抱抱 | 委屈求安慰 |
+| `love-confession.jpg` | 撩 | 高甜表白 |
+| `jealous.jpg` | 吃醋 | 占有欲发作 |
+| `no-reply.jpg` | 催回复 | 对方久不回 |
+| `clingy.jpg` | 粘人 | 自嘲撒娇 |
+| `report.jpg` | 有事汇报 | 报备、找话题 |
 
-```json
-{
-  "file": "happy.png",
-  "emotion": "开心",
-  "tags": ["开心", "笑", "哈哈", "赞同"],
-  "usage": "表达高兴、认可、庆祝"
-}
-```
+## 新增表情包的规则
+
+1. **格式必须是 JPG / PNG / GIF**。iPhone 的 HEIC 不能直接传——浏览器和聊天窗口都显示不出来（即使扩展名写成 .jpeg 也不行）。
+2. 文件名用英文小写 + 短横线，如 `happy-2.jpg`。不要中文、空格、括号。
+3. 尺寸 512×512 左右，单张控制 500KB 以内。
+4. 传完在 `stickers.json` 里补一条（file / emotion / tags / usage）。
 
 ## 给 AI 的提示词
 
-**基础版**（表情包不多时，直接把清单写进人设）：
+直接粘进人设或系统提示词（表情包少时用这个就够了）：
 
-> 你可以在回复末尾发表情包，用 Markdown 图片语法输出：
-> 开心 → `![开心](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers/happy.png)`
-> 无语 → `![无语](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers/speechless.png)`
+> 你可以在回复末尾发表情包，用 Markdown 图片语法输出，每次最多一张，不要连着发。
+> 收到 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/received.jpg)`
+> 亲亲 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/kiss.jpg)`
+> 想你 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/miss-you.jpg)`
+> 生气 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/angry.jpg)`
+> 求抱抱 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/hug.jpg)`
+> 撩 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/love-confession.jpg)`
+> 吃醋 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/jealous.jpg)`
+> 催回复 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/no-reply.jpg)`
+> 粘人 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/clingy.jpg)`
+> 有事汇报 `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/report.jpg)`
 
-**进阶版**（表情包多了以后，让 AI 先读索引再选图）：
+表情包多了以后，改成让 AI 先读索引再选图：
 
 > 表情包索引：https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers.json
-> 当回复适合发表情时，先读索引，挑最贴合当前情绪的 file，然后用
-> `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers/<file>)` 输出。每次最多一张，不要连着发。
-
-## 命名建议
-
-| 文件名 | 情绪 |
-| --- | --- |
-| `happy.png` | 开心 |
-| `speechless.png` | 无语 |
-| `cry.gif` | 哭 |
-| `ok.gif` | 好 / 收到 |
-| `angry.png` | 生气 |
-| `shy.png` | 害羞 |
-
-## 图片建议
-
-- 格式：png / gif / webp
-- 尺寸：宽 512px 左右
-- 体积：单张控制在 500KB 以内，太大 AI 客户端加载会慢
+> 当回复适合发表情时，先读索引，挑最贴合当前情绪的 file，用
+> `![](https://cdn.jsdelivr.net/gh/Lying209/stickers@main/<file>)` 输出。每次最多一张。
