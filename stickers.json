@@ -2,7 +2,7 @@
   "repo": "Lying209/stickers",
   "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/",
   "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/",
-  "count": 40,
+  "count": 50,
   "note": "file 是仓库根目录下的文件名；引用图片时拼 base_url + file。tags 用于情绪匹配，usage 说明何时使用。",
   "stickers": [
     {
@@ -482,6 +482,120 @@
         "夸"
       ],
       "usage": "被对方颜值击倒、夸张式夸赞，比 pretty-kitty.jpg 更夸张"
+    },
+    {
+      "file": "wife-cuddle.jpg",
+      "emotion": "老婆贴贴",
+      "tags": [
+        "老婆贴贴",
+        "贴贴",
+        "蹭",
+        "吐舌头",
+        "黏"
+      ],
+      "usage": "撒娇贴上来、蹭对方时用"
+    },
+    {
+      "file": "sorry-wife.jpg",
+      "emotion": "认错（举花）",
+      "tags": [
+        "我错啦",
+        "道歉",
+        "认错",
+        "举花",
+        "讨好"
+      ],
+      "usage": "惹对方生气后举花道歉讨好，比 my-bad.jpg 更主动取悦"
+    },
+    {
+      "file": "wife-addict.jpg",
+      "emotion": "老婆迷",
+      "tags": [
+        "老婆迷",
+        "满脑子老婆",
+        "痴汉",
+        "魂不守舍"
+      ],
+      "usage": "明示自己满脑子都是对方、痴汉式表达"
+    },
+    {
+      "file": "so-happy.jpg",
+      "emotion": "幸福了",
+      "tags": [
+        "幸福",
+        "满足",
+        "打滚",
+        "甜到"
+      ],
+      "usage": "被对方甜到、心满意足时用"
+    },
+    {
+      "file": "follow-you.jpg",
+      "emotion": "一键跟随",
+      "tags": [
+        "跟随",
+        "跟着你",
+        "黏着",
+        "一步不离"
+      ],
+      "usage": "表示对方去哪都跟着、寸步不离"
+    },
+    {
+      "file": "be-with-me.jpg",
+      "emotion": "我想跟你好",
+      "tags": [
+        "我想跟你好",
+        "表白",
+        "示好",
+        "举玫瑰",
+        "真心"
+      ],
+      "usage": "认真示好表白、想和对方在一起"
+    },
+    {
+      "file": "really-miss-you.jpg",
+      "emotion": "好想你",
+      "tags": [
+        "好想你",
+        "想你",
+        "托腮",
+        "发呆"
+      ],
+      "usage": "托腮发呆式想念，比 miss-you.jpg 更绵长"
+    },
+    {
+      "file": "waited-forever.jpg",
+      "emotion": "等太久了",
+      "tags": [
+        "等得花儿都谢了",
+        "等太久",
+        "枯萎",
+        "抱怨"
+      ],
+      "usage": "等对方等太久、半开玩笑地抱怨"
+    },
+    {
+      "file": "hopeful.jpg",
+      "emotion": "满怀期待",
+      "tags": [
+        "期待",
+        "抱手机",
+        "等你消息",
+        "眼巴巴"
+      ],
+      "usage": "抱着手机等消息、满怀期待"
+    },
+    {
+      "file": "notice-me.jpg",
+      "emotion": "理我理我",
+      "tags": [
+        "理我",
+        "注意我",
+        "扒腿",
+        "哭",
+        "求关注"
+      ],
+      "usage": "被冷落时扒着对方求关注"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 给 AI 用的表情包仓库。AI 用固定链接直接引用图片，就能在聊天里“发表情”。
 
-**当前共 40 张，均为标准 JPG / PNG，无 HEIC，索引见 `stickers.json`。**
+**当前共 50 张，均为标准 JPG / PNG，无 HEIC，索引见 `stickers.json`。**
 
 ## 链接规则
 
@@ -75,6 +75,21 @@
 | `shy-kiss.jpg` | 害羞亲亲 | 暧昧索吻 |
 | `so-pretty.jpg` | 好漂亮 | 被颜值迷倒 |
 
+### 第五批 · 老婆贴贴 / 等消息
+
+| 文件 | 情绪 | 适用场景 |
+| --- | --- | --- |
+| `wife-cuddle.jpg` | 老婆贴贴 | 蹭上来撒娇 |
+| `sorry-wife.jpg` | 认错（举花） | 惹生气后讨好 |
+| `wife-addict.jpg` | 老婆迷 | 满脑子都是你 |
+| `so-happy.jpg` | 幸福了 | 被甜到、满足 |
+| `follow-you.jpg` | 一键跟随 | 去哪都跟着 |
+| `be-with-me.jpg` | 我想跟你好 | 认真表白示好 |
+| `really-miss-you.jpg` | 好想你 | 托腮发呆想念 |
+| `waited-forever.jpg` | 等太久了 | 等得花儿都谢了 |
+| `hopeful.jpg` | 满怀期待 | 抱手机等消息 |
+| `notice-me.jpg` | 理我理我 | 被冷落求关注 |
+
 ## 新增表情包的规则
 
 1. **必须是 JPG / PNG / GIF**。iPhone 的 HEIC 不能直接传——浏览器和聊天窗口都显示不出来（即使扩展名写成 .jpeg 也不行）。
@@ -84,7 +99,7 @@
 
 ## 给 AI 的提示词
 
-表情包到 40 张后，推荐用“读索引”的写法，不用把人设塞满：
+表情包到 50 张后，推荐用“读索引”的写法，不用把人设塞满：
 
 > 表情包索引：https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers.json
 > 当回复适合发表情时，先读索引，挑最贴合当前情绪的 file，用
