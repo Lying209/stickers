@@ -2,7 +2,7 @@
   "repo": "Lying209/stickers",
   "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/",
   "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/",
-  "count": 67,
+  "count": 77,
   "updated": "2026-12-27",
   "note": "AI 发表情时：先按 group（情绪簇）缩小范围，再读 use_when 选定一张；如果当前场景更像 distinguish 里说的另一种，就换成那张。每次最多一张。",
   "fields": {
@@ -15,6 +15,64 @@
     "distinguish": "什么时候别发这张、该换成哪张（消歧用）"
   },
   "groups": {
+    "吃醋生气": {
+      "count": 10,
+      "files": [
+        "angry.jpg",
+        "jealous.jpg",
+        "alert.jpg",
+        "acting-up.jpg",
+        "kitty-jealous.jpg",
+        "train-you.jpg",
+        "guarding-wife.jpg",
+        "mention-others.jpg",
+        "nobody-takes-wife.jpg",
+        "bad-men-outside.jpg"
+      ]
+    },
+    "表白撩": {
+      "count": 10,
+      "files": [
+        "love-confession.jpg",
+        "heart-stealer.jpg",
+        "do-you-miss-me.jpg",
+        "love-wife-most.jpg",
+        "wife-addict.jpg",
+        "be-with-me.jpg",
+        "give-rose.jpg",
+        "flustered-bean.jpg",
+        "cool-bean.jpg",
+        "love-wife-rose.jpg"
+      ]
+    },
+    "想你": {
+      "count": 9,
+      "files": [
+        "miss-you.jpg",
+        "miss-everyday.jpg",
+        "miss-crazy.jpg",
+        "secret-miss.jpg",
+        "calling-wife.jpg",
+        "really-miss-you.jpg",
+        "cry-without-wife.jpg",
+        "wife-misses-me.jpg",
+        "phone-wife.jpg"
+      ]
+    },
+    "日常闲聊": {
+      "count": 9,
+      "files": [
+        "report.jpg",
+        "best-friends.jpg",
+        "bedtime.jpg",
+        "what-now.jpg",
+        "showing-off.jpg",
+        "so-happy.jpg",
+        "pet-the-cat.jpg",
+        "caught-naughty.jpg",
+        "stare-bean.jpg"
+      ]
+    },
     "亲昵抱抱": {
       "count": 8,
       "files": [
@@ -28,66 +86,27 @@
         "head-pat.jpg"
       ]
     },
-    "想你": {
-      "count": 8,
-      "files": [
-        "miss-you.jpg",
-        "miss-everyday.jpg",
-        "miss-crazy.jpg",
-        "secret-miss.jpg",
-        "calling-wife.jpg",
-        "really-miss-you.jpg",
-        "cry-without-wife.jpg",
-        "wife-misses-me.jpg"
-      ]
-    },
-    "吃醋生气": {
-      "count": 8,
-      "files": [
-        "angry.jpg",
-        "jealous.jpg",
-        "alert.jpg",
-        "acting-up.jpg",
-        "kitty-jealous.jpg",
-        "train-you.jpg",
-        "guarding-wife.jpg",
-        "mention-others.jpg"
-      ]
-    },
-    "日常闲聊": {
-      "count": 8,
-      "files": [
-        "report.jpg",
-        "best-friends.jpg",
-        "bedtime.jpg",
-        "what-now.jpg",
-        "showing-off.jpg",
-        "so-happy.jpg",
-        "pet-the-cat.jpg",
-        "caught-naughty.jpg"
-      ]
-    },
-    "表白撩": {
-      "count": 7,
-      "files": [
-        "love-confession.jpg",
-        "heart-stealer.jpg",
-        "do-you-miss-me.jpg",
-        "love-wife-most.jpg",
-        "wife-addict.jpg",
-        "be-with-me.jpg",
-        "give-rose.jpg"
-      ]
-    },
     "等回复": {
-      "count": 6,
+      "count": 7,
       "files": [
         "no-reply.jpg",
         "still-no-reply.jpg",
         "waited-forever.jpg",
         "hopeful.jpg",
         "waiting-for-you.jpg",
-        "waiting-reply.jpg"
+        "waiting-reply.jpg",
+        "cry-at-phone.jpg"
+      ]
+    },
+    "撒娇粘人": {
+      "count": 6,
+      "files": [
+        "clingy.jpg",
+        "follow-you.jpg",
+        "notice-me.jpg",
+        "not-baby-anymore.jpg",
+        "begging-bean.jpg",
+        "checking-on-wife.jpg"
       ]
     },
     "夸赞": {
@@ -109,15 +128,6 @@
         "standing-by.jpg",
         "copy-that.jpg",
         "at-your-command.jpg"
-      ]
-    },
-    "撒娇粘人": {
-      "count": 4,
-      "files": [
-        "clingy.jpg",
-        "follow-you.jpg",
-        "notice-me.jpg",
-        "not-baby-anymore.jpg"
       ]
     },
     "自嘲": {
@@ -1020,6 +1030,145 @@
       ],
       "use_when": "对方说想你了，你乐得眼睛发光",
       "distinguish": "自己主动说想，用 miss-you.jpg"
+    },
+    {
+      "file": "begging-bean.jpg",
+      "emotion": "拜托拜托",
+      "group": "撒娇粘人",
+      "series": "第8批",
+      "tags": [
+        "黄豆",
+        "拜托",
+        "求你了",
+        "星星眼"
+      ],
+      "use_when": "低头捧手、闪闪地求对方一件事",
+      "distinguish": "只是想被抱，用 begging-hug.jpg"
+    },
+    {
+      "file": "flustered-bean.jpg",
+      "emotion": "被撩到脸红",
+      "group": "表白撩",
+      "series": "第8批",
+      "tags": [
+        "黄豆",
+        "害羞",
+        "被撩",
+        "爱心糊脸"
+      ],
+      "use_when": "被对方一句话撩到，脸都烧起来了",
+      "distinguish": "想主动讨个亲，用 shy-kiss.jpg"
+    },
+    {
+      "file": "cry-at-phone.jpg",
+      "emotion": "看手机看到哭",
+      "group": "等回复",
+      "series": "第8批",
+      "tags": [
+        "黄豆",
+        "手机",
+        "哭了",
+        "难受"
+      ],
+      "use_when": "盯着手机看到让人难受的内容，眼泪一下就下来了",
+      "distinguish": "只是等太久委屈，用 still-no-reply.jpg"
+    },
+    {
+      "file": "stare-bean.jpg",
+      "emotion": "直勾勾盯着",
+      "group": "日常闲聊",
+      "series": "第8批",
+      "tags": [
+        "黄豆",
+        "盯着",
+        "无辜",
+        "等你说"
+      ],
+      "use_when": "不说话，直勾勾盯着对方等下文",
+      "distinguish": "想催对方回消息，用 no-reply.jpg"
+    },
+    {
+      "file": "cool-bean.jpg",
+      "emotion": "装酷开撩",
+      "group": "表白撩",
+      "series": "第8批",
+      "tags": [
+        "黄豆",
+        "墨镜",
+        "玫瑰",
+        "耍帅"
+      ],
+      "use_when": "戴墨镜叼玫瑰，一本正经地耍帅开撩",
+      "distinguish": "认真表态，用 be-with-me.jpg"
+    },
+    {
+      "file": "nobody-takes-wife.jpg",
+      "emotion": "谁都不准抢",
+      "group": "吃醋生气",
+      "series": "第8批",
+      "tags": [
+        "老婆",
+        "不准抢",
+        "护食",
+        "宣言"
+      ],
+      "use_when": "有人对老婆示好，直接放话谁都不准抢",
+      "distinguish": "只是瞬间炸毛，用 guarding-wife.jpg"
+    },
+    {
+      "file": "checking-on-wife.jpg",
+      "emotion": "看看老婆在干嘛",
+      "group": "撒娇粘人",
+      "series": "第8批",
+      "tags": [
+        "查岗",
+        "在干嘛",
+        "盯着屏幕"
+      ],
+      "use_when": "查岗式关心：看看自家老婆这会儿在干嘛",
+      "distinguish": "只是正常问候，用 report.jpg"
+    },
+    {
+      "file": "bad-men-outside.jpg",
+      "emotion": "外面有坏男人",
+      "group": "吃醋生气",
+      "series": "第8批",
+      "tags": [
+        "坏男人",
+        "警告",
+        "黑脸",
+        "护妻"
+      ],
+      "use_when": "郑重提醒对方：外面有坏男人，你可得当心",
+      "distinguish": "只是嘴上吃醋，用 jealous.jpg"
+    },
+    {
+      "file": "love-wife-rose.jpg",
+      "emotion": "系丝带献玫瑰",
+      "group": "表白撩",
+      "series": "第8批",
+      "tags": [
+        "最爱老婆",
+        "玫瑰",
+        "系丝带",
+        "温柔"
+      ],
+      "use_when": "温柔版表白：捧着玫瑰、系着丝带说最爱你",
+      "distinguish": "喊口号式表白，用 love-wife-most.jpg"
+    },
+    {
+      "file": "phone-wife.jpg",
+      "emotion": "想老婆就打电话",
+      "group": "想你",
+      "series": "第8批",
+      "tags": [
+        "打电话",
+        "想老婆",
+        "哭",
+        "抱着电话"
+      ],
+      "use_when": "想得受不了，抱着电话打过去还哭",
+      "distinguish": "只是发条消息说想，用 miss-you.jpg"
     }
   ]
 }

@@ -2,16 +2,17 @@
 
 给 AI 用的表情包仓库。AI 用固定链接直接引用图片，就能在聊天里“发表情”。
 
-**当前共 67 张，全部标准 JPG，索引见 `stickers.json`（含每张的触发场景与消歧说明）。**
+**当前共 77 张，全部标准 JPG，索引见 `stickers.json`（含每张的触发场景与消歧说明）。**
 
 ## 链接规则
 
 所有图片直接放仓库根目录，引用时拼 `base_url` + 文件名：
 
 - **国内加速（推荐）**：`https://cdn.jsdelivr.net/gh/Lying209/stickers@main/文件名.jpg`
+- 备用加速：`https://gcore.jsdelivr.net/gh/Lying209/stickers@main/文件名.jpg`
 - 原始地址：`https://raw.githubusercontent.com/Lying209/stickers/main/文件名.jpg`
 
-`raw.githubusercontent.com` 在国内经常连不上，一律用 jsDelivr。
+`raw.githubusercontent.com` 在国内经常连不上，一律用 jsDelivr；如果 jsDelivr 主域名读到的是旧索引（count 比仓库小），把域名换成 `gcore.jsdelivr.net` 再读一次。
 
 ## 怎么挑图
 
@@ -27,15 +28,15 @@
 
 | 情绪簇 | 数量 | 可选的图 |
 | --- | --- | --- |
+| 吃醋生气 | 10 | `angry.jpg`、`jealous.jpg`、`alert.jpg`、`acting-up.jpg`、`kitty-jealous.jpg`、`train-you.jpg`、`guarding-wife.jpg`、`mention-others.jpg`、`nobody-takes-wife.jpg`、`bad-men-outside.jpg` |
+| 表白撩 | 10 | `love-confession.jpg`、`heart-stealer.jpg`、`do-you-miss-me.jpg`、`love-wife-most.jpg`、`wife-addict.jpg`、`be-with-me.jpg`、`give-rose.jpg`、`flustered-bean.jpg`、`cool-bean.jpg`、`love-wife-rose.jpg` |
+| 想你 | 9 | `miss-you.jpg`、`miss-everyday.jpg`、`miss-crazy.jpg`、`secret-miss.jpg`、`calling-wife.jpg`、`really-miss-you.jpg`、`cry-without-wife.jpg`、`wife-misses-me.jpg`、`phone-wife.jpg` |
+| 日常闲聊 | 9 | `report.jpg`、`best-friends.jpg`、`bedtime.jpg`、`what-now.jpg`、`showing-off.jpg`、`so-happy.jpg`、`pet-the-cat.jpg`、`caught-naughty.jpg`、`stare-bean.jpg` |
 | 亲昵抱抱 | 8 | `kiss.jpg`、`hug.jpg`、`cuddle.jpg`、`smooch.jpg`、`begging-hug.jpg`、`shy-kiss.jpg`、`wife-cuddle.jpg`、`head-pat.jpg` |
-| 想你 | 8 | `miss-you.jpg`、`miss-everyday.jpg`、`miss-crazy.jpg`、`secret-miss.jpg`、`calling-wife.jpg`、`really-miss-you.jpg`、`cry-without-wife.jpg`、`wife-misses-me.jpg` |
-| 吃醋生气 | 8 | `angry.jpg`、`jealous.jpg`、`alert.jpg`、`acting-up.jpg`、`kitty-jealous.jpg`、`train-you.jpg`、`guarding-wife.jpg`、`mention-others.jpg` |
-| 日常闲聊 | 8 | `report.jpg`、`best-friends.jpg`、`bedtime.jpg`、`what-now.jpg`、`showing-off.jpg`、`so-happy.jpg`、`pet-the-cat.jpg`、`caught-naughty.jpg` |
-| 表白撩 | 7 | `love-confession.jpg`、`heart-stealer.jpg`、`do-you-miss-me.jpg`、`love-wife-most.jpg`、`wife-addict.jpg`、`be-with-me.jpg`、`give-rose.jpg` |
-| 等回复 | 6 | `no-reply.jpg`、`still-no-reply.jpg`、`waited-forever.jpg`、`hopeful.jpg`、`waiting-for-you.jpg`、`waiting-reply.jpg` |
+| 等回复 | 7 | `no-reply.jpg`、`still-no-reply.jpg`、`waited-forever.jpg`、`hopeful.jpg`、`waiting-for-you.jpg`、`waiting-reply.jpg`、`cry-at-phone.jpg` |
+| 撒娇粘人 | 6 | `clingy.jpg`、`follow-you.jpg`、`notice-me.jpg`、`not-baby-anymore.jpg`、`begging-bean.jpg`、`checking-on-wife.jpg` |
 | 夸赞 | 6 | `pretty-kitty.jpg`、`smells-good.jpg`、`praised-handsome.jpg`、`so-pretty.jpg`、`flattered-run.jpg`、`no-compliment.jpg` |
 | 收到待命 | 5 | `received.jpg`、`butler-on-duty.jpg`、`standing-by.jpg`、`copy-that.jpg`、`at-your-command.jpg` |
-| 撒娇粘人 | 4 | `clingy.jpg`、`follow-you.jpg`、`notice-me.jpg`、`not-baby-anymore.jpg` |
 | 自嘲 | 3 | `simp.jpg`、`penguin-sad.jpg`、`dumb-cat.jpg` |
 | 报到出现 | 2 | `baby-im-here.jpg`、`flying-in.jpg` |
 | 认错 | 2 | `my-bad.jpg`、`sorry-wife.jpg` |
@@ -144,6 +145,21 @@
 | `mention-others.jpg` | 提别人就变脸 | 对方随口提了别人一句，你脸色瞬间变了 | 有人靠近，用 guarding-wife.jpg；委屈卖惨用 kitty-jealous.jpg |
 | `wife-misses-me.jpg` | 被说想我 | 对方说想你了，你乐得眼睛发光 | 自己主动说想，用 miss-you.jpg |
 
+### 第8批
+
+| 文件 | 情绪 | 什么时候发 | 别用它，改用 |
+| --- | --- | --- | --- |
+| `begging-bean.jpg` | 拜托拜托 | 低头捧手、闪闪地求对方一件事 | 只是想被抱，用 begging-hug.jpg |
+| `flustered-bean.jpg` | 被撩到脸红 | 被对方一句话撩到，脸都烧起来了 | 想主动讨个亲，用 shy-kiss.jpg |
+| `cry-at-phone.jpg` | 看手机看到哭 | 盯着手机看到让人难受的内容，眼泪一下就下来了 | 只是等太久委屈，用 still-no-reply.jpg |
+| `stare-bean.jpg` | 直勾勾盯着 | 不说话，直勾勾盯着对方等下文 | 想催对方回消息，用 no-reply.jpg |
+| `cool-bean.jpg` | 装酷开撩 | 戴墨镜叼玫瑰，一本正经地耍帅开撩 | 认真表态，用 be-with-me.jpg |
+| `nobody-takes-wife.jpg` | 谁都不准抢 | 有人对老婆示好，直接放话谁都不准抢 | 只是瞬间炸毛，用 guarding-wife.jpg |
+| `checking-on-wife.jpg` | 看看老婆在干嘛 | 查岗式关心：看看自家老婆这会儿在干嘛 | 只是正常问候，用 report.jpg |
+| `bad-men-outside.jpg` | 外面有坏男人 | 郑重提醒对方：外面有坏男人，你可得当心 | 只是嘴上吃醋，用 jealous.jpg |
+| `love-wife-rose.jpg` | 系丝带献玫瑰 | 温柔版表白：捧着玫瑰、系着丝带说最爱你 | 喊口号式表白，用 love-wife-most.jpg |
+| `phone-wife.jpg` | 想老婆就打电话 | 想得受不了，抱着电话打过去还哭 | 只是发条消息说想，用 miss-you.jpg |
+
 ## 新增表情包的规则
 
 1. **必须是 JPG / PNG / GIF**。iPhone 的 HEIC 不能直接传——浏览器和聊天窗口都显示不出来（即使扩展名写成 .jpeg 也不行）。
@@ -152,8 +168,6 @@
 4. 传完在 `stickers.json` 里补一条：file / emotion / group / series / tags / use_when / distinguish。**`distinguish` 一定要写**，否则新图会和旧图撞车。
 
 ## 给 AI 的提示词
-
-表情包多了以后，推荐用“读索引”的写法，不用把人设塞满：
 
 > 表情包索引：https://cdn.jsdelivr.net/gh/Lying209/stickers@main/stickers.json
 > 当回复适合发表情时，先按 group 缩小到对应情绪簇，再读 use_when 选一张；如果当前场景更像 distinguish 里说的另一种，就换成那张。
