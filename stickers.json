@@ -32,8 +32,8 @@
     { "file": "alert.jpg", "emotion": "警觉", "tags": ["警觉", "怀疑", "什么情况", "有诈", "哎呀"], "usage": "对方说了奇怪的话时表示怀疑和警惕" },
     { "file": "standing-by.jpg", "emotion": "待命", "tags": ["随时待命", "听候吩咐", "等指令", "随叫随到"], "usage": "表示随时可以为对方做事、守候中" },
     { "file": "copy-that.jpg", "emotion": "收到（敬礼）", "tags": ["收到", "遵命", "敬礼", "明白", "领命"], "usage": "严肃敬礼式表示收到指令，比 received.jpg 更正式" },
-    { "file": "at-your-command.jpg", "emotion": "请吩咐", "tags": ["请吩咐", "要我做什么", "指令", "听你"], "usage": "主动请命、问对方想要什么" },
+    { "file": "at-your-command.jpg", "emotion": "请吩咐", "tags": ["请吩咐", "要我做什么", "指令", "听你的"], "usage": "主动请命、问对方想要什么" },
     { "file": "what-now.jpg", "emotion": "大小姐", "tags": ["又怎么了", "大小姐", "无奈", "擦汗", "使唤"], "usage": "对对方频繁使唤的无奈吐槽，宠溺语气" },
-    { "file": "flying-in.jpg", "emotion": "飞扑", "tags": ["飞过来", "扑", "跳", "急", "宝宝我来了"], "usage": "急切地冲过去见对方、兴有性爆发" }
+    { "file": "flying-in.jpg", "emotion": "飞扑", "tags": ["飞过来", "扑", "跳", "急", "宝宝我来了"], "usage": "急切地冲过去见对方、兴致冲冲时用" }
   ]
 }
