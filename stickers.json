@@ -2,7 +2,7 @@
   "repo": "Lying209/stickers",
   "base_url": "https://cdn.jsdelivr.net/gh/Lying209/stickers@main/",
   "raw_base_url": "https://raw.githubusercontent.com/Lying209/stickers/main/",
-  "count": 57,
+  "count": 67,
   "updated": "2026-12-27",
   "note": "AI 发表情时：先按 group（情绪簇）缩小范围，再读 use_when 选定一张；如果当前场景更像 distinguish 里说的另一种，就换成那张。每次最多一张。",
   "fields": {
@@ -16,7 +16,7 @@
   },
   "groups": {
     "亲昵抱抱": {
-      "count": 7,
+      "count": 8,
       "files": [
         "kiss.jpg",
         "hug.jpg",
@@ -24,7 +24,47 @@
         "smooch.jpg",
         "begging-hug.jpg",
         "shy-kiss.jpg",
-        "wife-cuddle.jpg"
+        "wife-cuddle.jpg",
+        "head-pat.jpg"
+      ]
+    },
+    "想你": {
+      "count": 8,
+      "files": [
+        "miss-you.jpg",
+        "miss-everyday.jpg",
+        "miss-crazy.jpg",
+        "secret-miss.jpg",
+        "calling-wife.jpg",
+        "really-miss-you.jpg",
+        "cry-without-wife.jpg",
+        "wife-misses-me.jpg"
+      ]
+    },
+    "吃醋生气": {
+      "count": 8,
+      "files": [
+        "angry.jpg",
+        "jealous.jpg",
+        "alert.jpg",
+        "acting-up.jpg",
+        "kitty-jealous.jpg",
+        "train-you.jpg",
+        "guarding-wife.jpg",
+        "mention-others.jpg"
+      ]
+    },
+    "日常闲聊": {
+      "count": 8,
+      "files": [
+        "report.jpg",
+        "best-friends.jpg",
+        "bedtime.jpg",
+        "what-now.jpg",
+        "showing-off.jpg",
+        "so-happy.jpg",
+        "pet-the-cat.jpg",
+        "caught-naughty.jpg"
       ]
     },
     "表白撩": {
@@ -39,40 +79,6 @@
         "give-rose.jpg"
       ]
     },
-    "日常闲聊": {
-      "count": 7,
-      "files": [
-        "report.jpg",
-        "best-friends.jpg",
-        "bedtime.jpg",
-        "what-now.jpg",
-        "showing-off.jpg",
-        "so-happy.jpg",
-        "pet-the-cat.jpg"
-      ]
-    },
-    "想你": {
-      "count": 6,
-      "files": [
-        "miss-you.jpg",
-        "miss-everyday.jpg",
-        "miss-crazy.jpg",
-        "secret-miss.jpg",
-        "calling-wife.jpg",
-        "really-miss-you.jpg"
-      ]
-    },
-    "吃醋生气": {
-      "count": 6,
-      "files": [
-        "angry.jpg",
-        "jealous.jpg",
-        "alert.jpg",
-        "acting-up.jpg",
-        "kitty-jealous.jpg",
-        "train-you.jpg"
-      ]
-    },
     "等回复": {
       "count": 6,
       "files": [
@@ -82,6 +88,17 @@
         "hopeful.jpg",
         "waiting-for-you.jpg",
         "waiting-reply.jpg"
+      ]
+    },
+    "夸赞": {
+      "count": 6,
+      "files": [
+        "pretty-kitty.jpg",
+        "smells-good.jpg",
+        "praised-handsome.jpg",
+        "so-pretty.jpg",
+        "flattered-run.jpg",
+        "no-compliment.jpg"
       ]
     },
     "收到待命": {
@@ -94,28 +111,21 @@
         "at-your-command.jpg"
       ]
     },
-    "夸赞": {
-      "count": 4,
-      "files": [
-        "pretty-kitty.jpg",
-        "smells-good.jpg",
-        "praised-handsome.jpg",
-        "so-pretty.jpg"
-      ]
-    },
     "撒娇粘人": {
-      "count": 3,
+      "count": 4,
       "files": [
         "clingy.jpg",
         "follow-you.jpg",
-        "notice-me.jpg"
+        "notice-me.jpg",
+        "not-baby-anymore.jpg"
       ]
     },
     "自嘲": {
-      "count": 2,
+      "count": 3,
       "files": [
         "simp.jpg",
-        "penguin-sad.jpg"
+        "penguin-sad.jpg",
+        "dumb-cat.jpg"
       ]
     },
     "报到出现": {
@@ -874,6 +884,142 @@
       ],
       "use_when": "夸张自嘲我完了、被抛弃了",
       "distinguish": "真吵架时别用"
+    },
+    {
+      "file": "dumb-cat.jpg",
+      "emotion": "笨蛋标签",
+      "group": "自嘲",
+      "series": "第7批",
+      "tags": [
+        "笨蛋",
+        "被吐槽",
+        "呆",
+        "100%笨蛋"
+      ],
+      "use_when": "被对方当成笨蛋、被吐槽笨，干脆认了",
+      "distinguish": "被批评要认错，用 my-bad.jpg"
+    },
+    {
+      "file": "cry-without-wife.jpg",
+      "emotion": "老婆不在就哭",
+      "group": "想你",
+      "series": "第7批",
+      "tags": [
+        "不在就哭",
+        "离不开",
+        "眼泪"
+      ],
+      "use_when": "对方一不在身边就哭，离不开人",
+      "distinguish": "只是普通想念，用 miss-you.jpg；久别绷不住用 miss-crazy.jpg"
+    },
+    {
+      "file": "caught-naughty.jpg",
+      "emotion": "被抓包",
+      "group": "日常闲聊",
+      "series": "第7批",
+      "tags": [
+        "被抓包",
+        "做坏事",
+        "装无辜",
+        "略"
+      ],
+      "use_when": "干坏事被对方抓个正着，吐舌头装无辜",
+      "distinguish": "真把人惹生气了要认错，用 my-bad.jpg"
+    },
+    {
+      "file": "head-pat.jpg",
+      "emotion": "被摸头",
+      "group": "亲昵抱抱",
+      "series": "第7批",
+      "tags": [
+        "摸头",
+        "顺毛",
+        "舒服",
+        "星星眼"
+      ],
+      "use_when": "被摸头、被顺毛，舒服到眼睛发光",
+      "distinguish": "只是想被顺毛，用 pet-the-cat.jpg；要抱用 hug.jpg"
+    },
+    {
+      "file": "guarding-wife.jpg",
+      "emotion": "护食黑脸",
+      "group": "吃醋生气",
+      "series": "第7批",
+      "tags": [
+        "护食",
+        "黑脸",
+        "有人靠近",
+        "别碰"
+      ],
+      "use_when": "有人靠近对方，你瞬间黑脸、把人护住",
+      "distinguish": "对方只是提了别人，用 mention-others.jpg"
+    },
+    {
+      "file": "flattered-run.jpg",
+      "emotion": "被夸得意",
+      "group": "夸赞",
+      "series": "第7批",
+      "tags": [
+        "被夸",
+        "得意",
+        "蹦着走",
+        "开心"
+      ],
+      "use_when": "被夸了一句，得意到蹦着走",
+      "distinguish": "被介绍给别人时，用 showing-off.jpg"
+    },
+    {
+      "file": "no-compliment.jpg",
+      "emotion": "没夸我就哭",
+      "group": "夸赞",
+      "series": "第7批",
+      "tags": [
+        "没被夸",
+        "委屈",
+        "哭成水洼"
+      ],
+      "use_when": "对方没夸你，委屈到哭成一摊水",
+      "distinguish": "被夸的时候，用 flattered-run.jpg"
+    },
+    {
+      "file": "not-baby-anymore.jpg",
+      "emotion": "不叫宝宝了",
+      "group": "撒娇粘人",
+      "series": "第7批",
+      "tags": [
+        "没叫宝宝",
+        "是不是不爱我了",
+        "胡思乱想"
+      ],
+      "use_when": "对方没叫你宝宝，你开始胡思乱想是不是不爱了",
+      "distinguish": "只是要关注，用 notice-me.jpg"
+    },
+    {
+      "file": "mention-others.jpg",
+      "emotion": "提别人就变脸",
+      "group": "吃醋生气",
+      "series": "第7批",
+      "tags": [
+        "提别人",
+        "变脸",
+        "黑底",
+        "凶"
+      ],
+      "use_when": "对方随口提了别人一句，你脸色瞬间变了",
+      "distinguish": "有人靠近，用 guarding-wife.jpg；委屈卖惨用 kitty-jealous.jpg"
+    },
+    {
+      "file": "wife-misses-me.jpg",
+      "emotion": "被说想我",
+      "group": "想你",
+      "series": "第7批",
+      "tags": [
+        "老婆说想我",
+        "乐开花",
+        "被摸脸"
+      ],
+      "use_when": "对方说想你了，你乐得眼睛发光",
+      "distinguish": "自己主动说想，用 miss-you.jpg"
     }
   ]
 }
